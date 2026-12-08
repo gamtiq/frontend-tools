@@ -529,6 +529,7 @@
 * [Paint.NET](https://www.getpaint.net/) - image and photo editing software for PCs that run Windows.
 
 ### Images, icons <a name="images"></a> [&#x2191;&nbsp;&#x2191;&nbsp;&#x2191;](#toc)
+* [Boxicons](https://boxicons.com/) - 3,800+ free icons for personal and commercial use, as SVGs, an icon font and React, Vue and Svelte packages.
 * [css.gg](https://css.gg/) - open-source CSS, SVG and Figma UI Icons, available in SVG Sprite, styled-components, NPM & API.
 * [Eva Icons](https://akveo.github.io/eva-icons/) - a pack of more than 480 beautifully crafted Open Source icons for common actions and items. Icons are provided in two visual types: Fill and Outline and in several formats, including PNG, SVG, font, Sketch, etc.
 * [Heroicons](https://heroicons.dev/) - a set of free MIT-licensed high-quality SVG icons for UI development.
