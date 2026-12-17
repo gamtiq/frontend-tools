@@ -563,6 +563,7 @@
 * [React Scan](https://react-scan.com/) - automatically detects performance issues in your React app.
 * [Size Limit](https://github.com/ai/size-limit) - calculate the real cost of your JS for end users and throws an error if the cost exceeds the limit.
 * [Source map explorer](https://github.com/danvk/source-map-explorer) - analyze and debug space usage through source maps. The source map explorer determines which file each byte in your minified code came from.
+* [SpokesX Video Bitrate & File Size Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - free browser-based HTML5 video payload and LCP budget calculator for H.264, H.265, VP9, and AV1 bitrates, bits-per-pixel quality tiers, and FFmpeg faststart flags.
 * [Statcounter GlobalStats](https://gs.statcounter.com) - browser / OS / device market share
 * [TS-Dependency-Graph](https://github.com/PSeitz/ts-dependency-graph) - prints a dependency graph in dot/mermaid format for a TypeScript or React project.
 * [Waterfaller](https://waterfaller.dev/) - focuses on issues in the network waterfall and provides recommendations for improvement.
