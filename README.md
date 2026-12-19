@@ -87,6 +87,7 @@
 * [Free for developers](https://free-for.dev/) - a list of software (SaaS, PaaS, IaaS, etc.) and other offerings that have free tiers for developers.
 * [Headless CMS](https://jamstack.org/headless-cms/) - a list of content management systems for JAMstack sites.
 * [iReact](http://ireact.cn/) - helps you discover the most fantastic, powerful React Components and Libraries, and makes it easy for you to pick one that’ll work for you.
+* [JavaScript Libraries](https://javascriptlibraries.com/compare) - compare npm packages side by side.
 * [JavaScripting](https://www.javascripting.com/) - the definitive source of the best JavaScript libraries, frameworks, and plugins.
 * [jQuery Plugins](https://jquery-plugins.net/) - categorized collection of jQuery plugins.
 * [JqueryScript.Net](https://www.jqueryscript.net/) - one of jQuery plugin websites that provide web designers and developers with a simple way to preview and download a variety of free jQuery plugins.
