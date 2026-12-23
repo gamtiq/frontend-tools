@@ -92,6 +92,7 @@
 * [JqueryScript.Net](https://www.jqueryscript.net/) - one of jQuery plugin websites that provide web designers and developers with a simple way to preview and download a variety of free jQuery plugins.
 * [JSter](http://jster.net/) - a catalog of frontend JavaScript libraries.
 * [JS.coach](https://js.coach/) - an opinionated catalog of open source JS packages.
+* [LaunchMention](https://launchmention.com/find) - compare tools for web app deployment, authentication and API testing with a sample task for each comparison.
 * [LibHunt](https://www.libhunt.com/) -  our goal is to help you find the software and libraries you need. All lists have been crafted by many experts from the relevant GitHub communities.
 * [Libraries.io](https://libraries.io/) - helps developers find new open source libraries, modules and frameworks and keep track of ones they depend upon.
 * [MicroJS](http://microjs.com) - fantastic Micro-Frameworks and Micro-Libraries for Fun and Profit!
