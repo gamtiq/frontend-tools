@@ -409,6 +409,7 @@
 * [Jest](https://jestjs.io/) - a delightful JavaScript Testing Framework with a focus on simplicity.
 * [Karma](http://karma-runner.github.io/) - a tool that allows you to execute JavaScript code in multiple real browsers.
 * [Majestic](https://github.com/Raathigesh/majestic) - zero config GUI for Jest.
+* [MiniPerf](https://github.com/MaxoPerf/miniperf) - a CLI that runs API, browser and load tests from YAML files, with browser steps in plain English.
 * [Mocha](https://mochajs.org/) - simple, flexible, fun JavaScript test framework for Node.js & The Browser.
 * [Mock Service Worker](https://github.com/mswjs/msw) - an API mocking library for browser and Node.js.
 * [Responsively App](https://responsively.app/) - a modified browser that helps in responsive web development.
