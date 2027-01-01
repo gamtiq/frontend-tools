@@ -5,6 +5,7 @@
 ## 工具目录 / 搜索 / 发现 / 比较服务
 
 - [AlternativeTo](https://alternativeto.net/) - 一项免费服务，可帮助您找到您喜欢和讨厌的产品的更好替代品。  
+- [Altworthy](https://altworthy.com/) - 查找大型科技公司旗下应用的替代品，对比所属公司、价格和许可证，查看信息来源和核实日期。
 - [awesome](https://awesome.re/) - 一个精选的awasome列表。
 - [很棒的开源](https://awesomeopensource.com/) - 通过搜索，浏览和组合主题来查找开源。
 - [awesome-react-components](https://github.com/brillout/awesome-react-components) - React 组件和库的精选列表。
