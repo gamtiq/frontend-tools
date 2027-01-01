@@ -78,6 +78,7 @@
 
 ### Tools catalog / search / discovery / comparison service <a name="tool-search"></a> [&#x2191;&nbsp;&#x2191;&nbsp;&#x2191;](#toc)
 * [AlternativeTo](https://alternativeto.net/) - a free service that helps you find better alternatives to the products you love and hate.
+* [Altworthy](https://altworthy.com/) - find alternatives to Big Tech apps and compare ownership, prices and licenses against dated sources.
 * [awesome](https://awesome.re/) - a curated list of awesome lists.
 * [Awesome Open Source](https://awesomeopensource.com/) - find open source by searching, browsing and combining topics.
 * [awesome-react-components](https://github.com/brillout/awesome-react-components) - curated list of React components & libraries.
